@@ -9017,6 +9017,71 @@
       "imageUrl": "",
       "officialLink": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6693",
       "group": "Hasunosora"
+    },
+    {
+      "id": "scraped-198ff0e940c6",
+      "type": "Uncategorized",
+      "title": "KADOKAWAより11月発売の新刊書籍のお知らせ",
+      "date": "2026-11-30",
+      "location": "",
+      "ticketInfo": "TODO",
+      "specialOffer": "TODO",
+      "description": "",
+      "imageUrl": "",
+      "officialLink": "https://www.lovelive-anime.jp/otonokizaka/detail.php?p=01_6775",
+      "group": "μ's"
+    },
+    {
+      "id": "scraped-57d720c8d208",
+      "type": "Uncategorized",
+      "title": "浦の星女学院キッチンカーより新メニューのお知らせ",
+      "date": "2026-11-30",
+      "location": "",
+      "ticketInfo": "TODO",
+      "specialOffer": "TODO",
+      "description": "",
+      "imageUrl": "",
+      "officialLink": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6873",
+      "group": "Aqours"
+    },
+    {
+      "id": "scraped-3b96b9e10e50",
+      "type": "Uncategorized",
+      "title": "「結ヶ丘女子高等学校キッチンカー」より新メニューのお知らせ",
+      "date": "2026-11-30",
+      "location": "",
+      "ticketInfo": "TODO",
+      "specialOffer": "TODO",
+      "description": "",
+      "imageUrl": "",
+      "officialLink": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6878",
+      "group": "Liella!"
+    },
+    {
+      "id": "scraped-11ef906729c9",
+      "type": "Uncategorized",
+      "title": "ゲーマーズより金沢フォーラス20周年記念商品のお知らせ",
+      "date": "2026-11-30",
+      "location": "",
+      "ticketInfo": "TODO",
+      "specialOffer": "TODO",
+      "description": "",
+      "imageUrl": "",
+      "officialLink": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6876",
+      "group": "Hasunosora"
+    },
+    {
+      "id": "scraped-1382b76f9738",
+      "type": "Uncategorized",
+      "title": "ゲーマーズ30周年を記念した「ゲーマーズ30周年×『ラブライブ！シリーズ』マンスリーフェア」第6弾 12月「幻日のヨハネ-SUNSHINE in the MIRROR-」開催！",
+      "date": "2026-11-30",
+      "location": "",
+      "ticketInfo": "TODO",
+      "specialOffer": "TODO",
+      "description": "",
+      "imageUrl": "",
+      "officialLink": "https://www.lovelive-anime.jp/news/01_6877.html",
+      "group": "All"
     }
   ]
 }
