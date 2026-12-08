@@ -9290,6 +9290,32 @@
       "imageUrl": "",
       "officialLink": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6904",
       "group": "Liella!"
+    },
+    {
+      "id": "scraped-8881afdfec46",
+      "type": "Uncategorized",
+      "title": "ゲーマーズより新商品のお知らせです！",
+      "date": "2026-12-08",
+      "location": "",
+      "ticketInfo": "TODO",
+      "specialOffer": "TODO",
+      "description": "",
+      "imageUrl": "",
+      "officialLink": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6899",
+      "group": "Aqours"
+    },
+    {
+      "id": "scraped-d5f279c918cc",
+      "type": "Uncategorized",
+      "title": "「虹ヶ咲学園キッチンカー」よりバースデー記念ドリンクメニュー販売のお知らせ",
+      "date": "2026-12-08",
+      "location": "",
+      "ticketInfo": "TODO",
+      "specialOffer": "TODO",
+      "description": "",
+      "imageUrl": "",
+      "officialLink": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6906",
+      "group": "Nijigasaki"
     }
   ]
 }
