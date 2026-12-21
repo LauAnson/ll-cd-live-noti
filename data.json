@@ -9901,6 +9901,32 @@
       "imageUrl": "",
       "officialLink": "https://www.lovelive-anime.jp/news/01_6945.html",
       "group": "All"
+    },
+    {
+      "id": "scraped-d71dd6d90ad5",
+      "type": "Uncategorized",
+      "title": "「THEキャラCAFÉ×ラブライブ！シリーズ」より新メニューのお知らせ",
+      "date": "2026-12-21",
+      "location": "",
+      "ticketInfo": "TODO",
+      "specialOffer": "TODO",
+      "description": "",
+      "imageUrl": "",
+      "officialLink": "https://www.lovelive-anime.jp/otonokizaka/detail.php?p=01_6957",
+      "group": "μ's"
+    },
+    {
+      "id": "scraped-c6462ea60ce7",
+      "type": "Uncategorized",
+      "title": "虹ヶ咲学園購買部より「BIRTHDAYプレゼント2027～桜坂しずくお祝いセット～」＆「BIRTHDAYプレゼント～桜坂しずくお祝い缶バッジセット～」が登場！",
+      "date": "2026-12-21",
+      "location": "",
+      "ticketInfo": "TODO",
+      "specialOffer": "TODO",
+      "description": "",
+      "imageUrl": "",
+      "officialLink": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6950",
+      "group": "Nijigasaki"
     }
   ]
 }
